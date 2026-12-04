@@ -195,8 +195,8 @@ importers:
         specifier: ^1.3.2
         version: 1.3.2(react@19.3.1)
       '@reactuses/core':
-        specifier: ^6.6.1
-        version: 6.6.1(react@19.3.1)
+        specifier: ^6.7.0
+        version: 6.7.0(react@19.3.1)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -1035,8 +1035,8 @@ packages:
   '@radix-ui/rect@1.1.3':
     resolution: {integrity: sha512-JtyZR+mqgBibTo8xea3B6ZRmzZiM/YeVBtUkas6zMuXjAlfIFIW2FgqeM9eLyvEaYX66vr6DJMK+4U6LV0KhNw==}
 
-  '@reactuses/core@6.6.1':
-    resolution: {integrity: sha512-wAEVuu+KwZS4nLD4No6aDJsJETsUg2r6jMg75CaUHaybt48jpCXbXq0lVvQg5wseNbXWh/NCUHTRAiohBdHwaw==}
+  '@reactuses/core@6.7.0':
+    resolution: {integrity: sha512-SvXeFQNye/yforr7sX4hdzFXSSXrY+bvWwtcJKTqwd2b2oFHYMp+oXQgUWg4/LT/C9L7PDO26ZsPmQfi9uZ2xQ==}
     peerDependencies:
       qrcode: ^1.5
       react: ^16.8.0  || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -3806,7 +3806,7 @@ snapshots:
 
   '@radix-ui/rect@1.1.3': {}
 
-  '@reactuses/core@6.6.1(react@19.3.1)':
+  '@reactuses/core@6.7.0(react@19.3.1)':
     dependencies:
       '@microsoft/fetch-event-source': 2.0.1
       js-cookie: 3.0.8
